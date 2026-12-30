@@ -1,0 +1,42 @@
+n=2 part 0/1 classes 2 {'sym': 2, 'asym': 0, 'none': 0}; extensions listed 1, excluded 0; dichotomies 0; random networks 388; OK
+n=3 part 0/1 classes 4 {'sym': 4, 'asym': 0, 'none': 0}; extensions listed 6, excluded 1; dichotomies 1; random networks 381; OK
+n=4 part 0/1 classes 13 {'sym': 13, 'asym': 0, 'none': 0}; extensions listed 50, excluded 14; dichotomies 14; random networks 381; OK
+not realizable: any weights [6, 9, 15, 19, 20, 24] certificates 5
+n=5 part 0/1 classes 82 {'sym': 81, 'asym': 0, 'none': 1}; extensions listed 562, excluded 341; dichotomies 465; random networks 378; OK
+not realizable: symmetric weights [4, 11, 14, 19, 21, 24, 32] certificates 12
+not realizable: any weights [4, 10, 15, 17, 23, 24, 32] certificates 6
+not realizable: any weights [6, 9, 15, 19, 24, 35, 36] certificates 6
+not realizable: any weights [7, 8, 14, 18, 21, 25, 33, 34] certificates 6
+not realizable: any weights [3, 13, 14, 16, 22, 25, 33, 34] certificates 6
+not realizable: symmetric weights [7, 10, 12, 17, 18, 29, 33, 34] certificates 15
+not realizable: any weights [3, 6, 9, 16, 29, 30, 33, 34] certificates 6
+not realizable: any weights [0, 6, 9, 15, 19, 24, 35, 36] certificates 8
+not realizable: any weights [6, 9, 15, 19, 20, 24, 35, 36] certificates 6
+not realizable: any weights [1, 13, 14, 20, 25, 26, 35, 36] certificates 7
+not realizable: any weights [7, 10, 12, 17, 20, 27, 35, 36] certificates 6
+not realizable: any weights [6, 11, 17, 23, 24, 35, 36, 40] certificates 7
+not realizable: any weights [7, 12, 16, 22, 25, 35, 36, 40] certificates 7
+not realizable: any weights [6, 9, 19, 29, 30, 35, 36, 40] certificates 7
+not realizable: any weights [6, 11, 12, 17, 23, 24, 39, 40] certificates 7
+not realizable: any weights [1, 2, 13, 14, 20, 25, 26, 35, 36] certificates 8
+not realizable: any weights [6, 9, 15, 19, 20, 24, 35, 36, 40] certificates 6
+not realizable: any weights [6, 11, 12, 17, 23, 24, 35, 36, 40] certificates 6
+not realizable: any weights [7, 11, 12, 16, 22, 25, 35, 36, 40] certificates 6
+not realizable: any weights [1, 12, 21, 22, 25, 26, 35, 36, 40] certificates 8
+not realizable: any weights [5, 11, 18, 23, 24, 29, 35, 36, 40] certificates 8
+not realizable: any weights [5, 6, 9, 19, 29, 30, 35, 36, 40] certificates 7
+not realizable: any weights [6, 11, 12, 17, 23, 24, 33, 39, 40] certificates 7
+not realizable: any weights [6, 10, 13, 18, 23, 24, 33, 39, 40] certificates 8
+not realizable: any weights [8, 14, 19, 20, 31, 35, 38, 41, 48] certificates 8
+not realizable: any weights [5, 6, 9, 10, 19, 29, 30, 35, 36, 40] certificates 7
+not realizable: any weights [6, 10, 13, 17, 18, 23, 24, 33, 39, 40] certificates 9
+not realizable: any weights [6, 9, 15, 19, 20, 24, 35, 36, 40, 48] certificates 6
+not realizable: any weights [4, 13, 19, 22, 24, 31, 35, 38, 41, 48] certificates 7
+n=6 part 0/4 classes 6540 {'sym': 6511, 'asym': 2, 'none': 27}; extensions listed 15890, excluded 22821; dichotomies 37314; random networks 387; OK
+n=6 part 1/4 classes 6540 {'sym': 6511, 'asym': 2, 'none': 27}; extensions listed 15730, excluded 22984; dichotomies 37569; random networks 377; OK
+n=6 part 2/4 classes 6540 {'sym': 6511, 'asym': 2, 'none': 27}; extensions listed 15650, excluded 23045; dichotomies 38029; random networks 380; OK
+n=6 part 3/4 classes 6540 {'sym': 6511, 'asym': 2, 'none': 27}; extensions listed 15711, excluded 22886; dichotomies 37544; random networks 380; OK
+stable states of the asymmetric network: 8 , exactly S = [2, 20, 23, 36, 41, 70, 97, 106]
+certificate with 8 multipliers, all equal to [1] : a positive sum equals 0, so symmetric weights are impossible; OK
+threshold functions 104
+non-empty sets 556; empty set 1

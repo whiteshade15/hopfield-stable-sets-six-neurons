@@ -1,0 +1,135 @@
+groupe 8, classes de conjugaison 5
+taille 1 : classes 1, ensembles etiquetes 4
+taille 2 : classes 1, ensembles etiquetes 2
+n=2 TOTAL classes 2, ensembles 6
+n=2 lignes 2, classes distinctes 2, somme des orbites 6
+taille 1 : classes 1, ensembles etiquetes 4
+taille 2 : classes 1, ensembles etiquetes 2
+groupe 48, classes de conjugaison 10
+taille 1 : classes 1, ensembles etiquetes 8
+taille 2 : classes 2, ensembles etiquetes 16
+taille 3 : classes 1, ensembles etiquetes 8
+n=3 TOTAL classes 4, ensembles 32
+n=3 lignes 4, classes distinctes 4, somme des orbites 32
+taille 1 : classes 1, ensembles etiquetes 8
+taille 2 : classes 2, ensembles etiquetes 16
+taille 3 : classes 1, ensembles etiquetes 8
+groupe 384, classes de conjugaison 20
+taille 1 : classes 1, ensembles etiquetes 16
+taille 2 : classes 3, ensembles etiquetes 88
+taille 3 : classes 3, ensembles etiquetes 208
+taille 4 : classes 4, ensembles etiquetes 188
+taille 5 : classes 1, ensembles etiquetes 48
+taille 6 : classes 1, ensembles etiquetes 8
+n=4 TOTAL classes 13, ensembles 556
+n=4 lignes 13, classes distinctes 13, somme des orbites 556
+taille 1 : classes 1, ensembles etiquetes 16
+taille 2 : classes 3, ensembles etiquetes 88
+taille 3 : classes 3, ensembles etiquetes 208
+taille 4 : classes 4, ensembles etiquetes 188
+taille 5 : classes 1, ensembles etiquetes 48
+taille 6 : classes 1, ensembles etiquetes 8
+groupe 3840, classes de conjugaison 36
+taille 1 : classes 1, ensembles etiquetes 32
+taille 2 : classes 4, ensembles etiquetes 416
+taille 3 : classes 6, ensembles etiquetes 2880
+taille 4 : classes 16, ensembles etiquetes 11240
+taille 5 : classes 21, ensembles etiquetes 23296
+taille 6 : classes 18, ensembles etiquetes 19408
+taille 7 : classes 10, ensembles etiquetes 8224
+taille 8 : classes 4, ensembles etiquetes 1840
+taille 9 : classes 1, ensembles etiquetes 320
+taille 10 : classes 1, ensembles etiquetes 32
+n=5 TOTAL classes 82, ensembles 67688
+n=5 lignes 82, classes distinctes 82, somme des orbites 67688
+taille 1 : classes 1, ensembles etiquetes 32
+taille 2 : classes 4, ensembles etiquetes 416
+taille 3 : classes 6, ensembles etiquetes 2880
+taille 4 : classes 16, ensembles etiquetes 11240
+taille 5 : classes 21, ensembles etiquetes 23296
+taille 6 : classes 18, ensembles etiquetes 19408
+taille 7 : classes 10, ensembles etiquetes 8224
+taille 8 : classes 4, ensembles etiquetes 1840
+taille 9 : classes 1, ensembles etiquetes 320
+taille 10 : classes 1, ensembles etiquetes 32
+groupe 46080, classes de conjugaison 65
+taille 1 : classes 1, ensembles etiquetes 64
+taille 2 : classes 5, ensembles etiquetes 1824
+taille 3 : classes 11, ensembles etiquetes 30720
+taille 4 : classes 50, ensembles etiquetes 337040
+taille 5 : classes 156, ensembles etiquetes 2467392
+taille 6 : classes 504, ensembles etiquetes 11550720
+taille 7 : classes 986, ensembles etiquetes 28875264
+taille 8 : classes 1333, ensembles etiquetes 40639320
+taille 9 : classes 1220, ensembles etiquetes 38125120
+taille 10 : classes 945, ensembles etiquetes 28198720
+taille 11 : classes 612, ensembles etiquetes 17921216
+taille 12 : classes 366, ensembles etiquetes 9852304
+taille 13 : classes 187, ensembles etiquetes 4625920
+taille 14 : classes 96, ensembles etiquetes 1838880
+taille 15 : classes 39, ensembles etiquetes 615616
+taille 16 : classes 18, ensembles etiquetes 170400
+taille 17 : classes 6, ensembles etiquetes 37440
+taille 18 : classes 3, ensembles etiquetes 6080
+taille 19 : classes 1, ensembles etiquetes 640
+taille 20 : classes 1, ensembles etiquetes 32
+n=6 TOTAL classes 6540, ensembles 185294712
+n=6 lignes 6540, classes distinctes 6540, somme des orbites 185294712
+taille 1 : classes 1, ensembles etiquetes 64
+taille 2 : classes 5, ensembles etiquetes 1824
+taille 3 : classes 11, ensembles etiquetes 30720
+taille 4 : classes 50, ensembles etiquetes 337040
+taille 5 : classes 156, ensembles etiquetes 2467392
+taille 6 : classes 504, ensembles etiquetes 11550720
+taille 7 : classes 986, ensembles etiquetes 28875264
+taille 8 : classes 1333, ensembles etiquetes 40639320
+taille 9 : classes 1220, ensembles etiquetes 38125120
+taille 10 : classes 945, ensembles etiquetes 28198720
+taille 11 : classes 612, ensembles etiquetes 17921216
+taille 12 : classes 366, ensembles etiquetes 9852304
+taille 13 : classes 187, ensembles etiquetes 4625920
+taille 14 : classes 96, ensembles etiquetes 1838880
+taille 15 : classes 39, ensembles etiquetes 615616
+taille 16 : classes 18, ensembles etiquetes 170400
+taille 17 : classes 6, ensembles etiquetes 37440
+taille 18 : classes 3, ensembles etiquetes 6080
+taille 19 : classes 1, ensembles etiquetes 640
+taille 20 : classes 1, ensembles etiquetes 32
+poids controles {(2, 'sym'): 2, (3, 'sym'): 4, (4, 'sym'): 13, (5, 'sym'): 81, (5, 'none'): 1, (6, 'sym'): 6511, (6, 'asym'): 2, (6, 'none'): 27}
+stockable sym [4, 11, 14, 19, 21, 24, 32] stables en plus [7, 35, 42, 49]
+stockable sym [7, 10, 12, 17, 18, 29, 33, 34] stables en plus [24, 40, 45]
+n 5 [6, 9, 15, 19, 20, 24] exclue en asym (conv. large) : True LP exacts 25 noeuds 1
+n 6 [4, 11, 14, 19, 21, 24, 32] exclue en sym (conv. large) : True LP exacts 54 noeuds 2
+n 6 [4, 10, 15, 17, 23, 24, 32] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [6, 9, 15, 19, 24, 35, 36] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [7, 8, 14, 18, 21, 25, 33, 34] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n 6 [3, 13, 14, 16, 22, 25, 33, 34] exclue en asym (conv. large) : True LP exacts 36 noeuds 1
+n 6 [7, 10, 12, 17, 18, 29, 33, 34] exclue en sym (conv. large) : True LP exacts 66 noeuds 2
+n 6 [3, 6, 9, 16, 29, 30, 33, 34] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [0, 6, 9, 15, 19, 24, 35, 36] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n 6 [6, 9, 15, 19, 20, 24, 35, 36] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [1, 13, 14, 20, 25, 26, 35, 36] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [7, 10, 12, 17, 20, 27, 35, 36] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [6, 11, 17, 23, 24, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 42 noeuds 1
+n 6 [7, 12, 16, 22, 25, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 36 noeuds 1
+n 6 [6, 9, 19, 29, 30, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [6, 11, 12, 17, 23, 24, 39, 40] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [1, 2, 13, 14, 20, 25, 26, 35, 36] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n 6 [6, 9, 15, 19, 20, 24, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [6, 11, 12, 17, 23, 24, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [7, 11, 12, 16, 22, 25, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n 6 [1, 12, 21, 22, 25, 26, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 42 noeuds 1
+n 6 [5, 11, 18, 23, 24, 29, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 42 noeuds 1
+n 6 [5, 6, 9, 19, 29, 30, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n 6 [6, 11, 12, 17, 23, 24, 33, 39, 40] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [6, 10, 13, 18, 23, 24, 33, 39, 40] exclue en asym (conv. large) : True LP exacts 48 noeuds 1
+n 6 [8, 14, 19, 20, 31, 35, 38, 41, 48] exclue en asym (conv. large) : True LP exacts 36 noeuds 1
+n 6 [5, 6, 9, 10, 19, 29, 30, 35, 36, 40] exclue en asym (conv. large) : True LP exacts 18 noeuds 1
+n 6 [6, 10, 13, 17, 18, 23, 24, 33, 39, 40] exclue en asym (conv. large) : True LP exacts 42 noeuds 1
+n 6 [6, 9, 15, 19, 20, 24, 35, 36, 40, 48] exclue en asym (conv. large) : True LP exacts 30 noeuds 1
+n 6 [4, 13, 19, 22, 24, 31, 35, 38, 41, 48] exclue en asym (conv. large) : True LP exacts 24 noeuds 1
+n=7 stables [2, 20, 23, 36, 41, 70, 97, 106] exact True etats a egalite 0 en strict : champs nuls non stables 0
+n=7 sym : non support [(2, 2, '1/8'), (20, 1, '1/8'), (23, 1, '1/8'), (36, 6, '1/8'), (41, 0, '1/8'), (70, 2, '1/8'), (97, 6, '1/8'), (106, 0, '1/8')]
+neurone 0 somme h 0 coef ['-', 0, 0, 0, 0, 0, -2]
+neurone 6 somme h 0 coef [2, 0, 0, 0, 0, 0, '-']
+S7 minimal pour l inclusion : True
